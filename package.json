@@ -1,0 +1,15 @@
+{
+  "name": "bitsgap",
+  "version": "1.0.0",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.9.1",
+    "dotenv": "^17.2.3"
+  },
+  "scripts": {
+    "test": "npx playwright test --project=chrome",
+    "auth:setup": "npx playwright test --project=authentication",
+    "report": "npx playwright show-report"
+  }
+}
